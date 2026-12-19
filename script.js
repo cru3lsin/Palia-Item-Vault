@@ -142,16 +142,7 @@ function showInventoryCategory(category) {
 
                     <div class="quality-group">
                         <h4>Normal Quality</h4>
-
-                        <label>
-                            Character Inventory
-                            <input type="number" min="0" step="1"
-                                value="${normal.character}"
-                                data-item="${encodeURIComponent(item.name)}"
-                                data-quality="normal"
-                                data-location="character">
-                        </label>
-
+                        
                         <label>
                             Home Storage
                             <input type="number" min="0" step="1"
@@ -160,7 +151,16 @@ function showInventoryCategory(category) {
                                 data-quality="normal"
                                 data-location="home">
                         </label>
-
+                        
+                        <label>
+                            Character Inventory
+                            <input type="number" min="0" step="1"
+                                value="${normal.character}"
+                                data-item="${encodeURIComponent(item.name)}"
+                                data-quality="normal"
+                                data-location="character">
+                        </label>
+                                               
                         <div class="item-total normal-total">
                             Normal Total: ${Number(normal.character) + Number(normal.home)}
                         </div>
@@ -170,21 +170,21 @@ function showInventoryCategory(category) {
                         <h4>Star Quality</h4>
 
                         <label>
-                            Character Inventory
-                            <input type="number" min="0" step="1"
-                                value="${starred.character}"
-                                data-item="${encodeURIComponent(item.name)}"
-                                data-quality="starred"
-                                data-location="character">
-                        </label>
-
-                        <label>
                             Home Storage
                             <input type="number" min="0" step="1"
                                 value="${starred.home}"
                                 data-item="${encodeURIComponent(item.name)}"
                                 data-quality="starred"
                                 data-location="home">
+                        </label>
+
+                        <label>
+                            Character Inventory
+                            <input type="number" min="0" step="1"
+                                value="${starred.character}"
+                                data-item="${encodeURIComponent(item.name)}"
+                                data-quality="starred"
+                                data-location="character">
                         </label>
 
                         <div class="item-total starred-total">
@@ -357,15 +357,15 @@ document.getElementById("inventory-items").addEventListener("input", event => {
 
     if (!saved.normal) {
         saved.normal = {
-            character: Number(saved.character) || 0,
             home: Number(saved.home) || 0
+            character: Number(saved.character) || 0,
         };
     }
 
     if (!saved.starred) {
         saved.starred = {
-            character: 0,
             home: 0
+            character: 0,
         };
     }
 
