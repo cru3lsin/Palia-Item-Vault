@@ -188,7 +188,7 @@ function showInventoryCategory(category) {
                         </label>
 
                         <div class="item-total starred-total">
-                            Star Total: ${Number(starred.character) + Number(starred.home)}
+                            Star Total: ${Number(starred.home) + Number(starred.character)}
                         </div>
                     </div>
 
@@ -378,10 +378,10 @@ document.getElementById("inventory-items").addEventListener("input", event => {
     const itemCard = event.target.closest(".inventory-item");
 
     const normalTotal =
-        Number(saved.normal.character) + Number(saved.normal.home);
+        Number(saved.normal.home) + Number(saved.normal.character);
 
     const starredTotal =
-        Number(saved.starred.character) + Number(saved.starred.home);
+        Number(saved.starred.home) + Number(saved.starred.character);
 
     itemCard.querySelector(".normal-total").textContent =
         `Normal Total: ${normalTotal}`;
