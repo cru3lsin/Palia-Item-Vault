@@ -124,13 +124,13 @@ function showInventoryCategory(category) {
         const saved = inventoryData[item.name] || {};
 
         const normal = saved.normal || {
-            character: saved.character || 0,
             home: saved.home || 0
+            character: saved.character || 0,
         };
 
         const starred = saved.starred || {
-            character: 0,
             home: 0
+            character: 0,
         };
 
         return `
