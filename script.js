@@ -357,14 +357,14 @@ document.getElementById("inventory-items").addEventListener("input", event => {
 
     if (!saved.normal) {
         saved.normal = {
-            home: Number(saved.home) || 0
+            home: Number(saved.home) || 0,
             character: Number(saved.character) || 0,
         };
     }
 
     if (!saved.starred) {
         saved.starred = {
-            home: 0
+            home: 0,
             character: 0,
         };
     }
