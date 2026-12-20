@@ -505,6 +505,7 @@ const itemCatalog = [
 { name: "Floatfish Mushroom", category: "Gatherables", rarity: "Common", price: 9, starPrice: 13, location: "Elderwood", obtain: "Foraging, Hunting Shmoles, Ranching", image: "Images/Floatfish Mushroom.png" },
 { name: "Flowtato", category: "Gatherables", rarity: "Rare", price: 60, starPrice: 90, location: "Elderwood", obtain: "Foraging", image: "Images/Flowtato.png" },
 { name: "Golden Fern", category: "Gatherables", rarity: "Rare", price: 60, starPrice: 90, location: "Royal Highlands", obtain: "Foraging", image: "Images/Golden Fern.png" },
+{ name: "Green Pearl", category: "Gatherables", rarity: "Epic", price: 295, starPrice: null, location: "Bahari Bay", obtain: "Foraging", image: "Images/Green Pearl.png" },
 { name: "Heartdrop Lily", category: "Gatherables", rarity: "Epic", price: 100, starPrice: 150, location: "Bahari Bay", obtain: "Foraging, Ranching, Rummage Piles, Foraging Guild", image: "Images/Heartdrop Lily.png" },
 { name: "Heat Root", category: "Gatherables", rarity: "Rare", price: 60, starPrice: 90, location: "Bahari Bay", obtain: "Foraging, Foraging Guild, Zeki's Prize Wheel, Rummage Piles", image: "Images/Heat Root.png" },
 { name: "Honey", category: "Gatherables", rarity: "Uncommon", price: 23, starPrice: 34, location: "Bahari Bay, Elderwood", obtain: "Foraging from hanging tree hives, Ranching", image: "Images/Honey.png" },
